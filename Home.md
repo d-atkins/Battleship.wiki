@@ -83,4 +83,4 @@
           * if valid: place ship and go to next ship in @ships
       * print that it has placed ships
 
-@board.cells[@coordinate_guesses.sample]
+@board.cells[@coordinate_guesses.sample] <- example of picking a random Cell to be fired upon
