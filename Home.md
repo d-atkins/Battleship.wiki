@@ -23,7 +23,10 @@
     * initialize should instantiate the player and computer
   * #set_up:
     * set_up should just call the respective get_ready methods of the player and computer
-      * this should result in the player's and computer's boards having ships on them
+      * this should result in the player's and computer's boards having ships on them. All of the work to place ships will be done in the Player and Computer classes, #set_up will simply invoke those methods
+      * ```ruby
+        computer.get_ready
+        ```
 
 ## class Player
 
