@@ -17,7 +17,7 @@
 * attritubes: 
   > a game object should have a player and a computer. the player and user each have their own boards.
 
-* methods: initialize
+* methods:
   > #initialize:
     > initialize should instantiate the player and computer
   > #set_up
