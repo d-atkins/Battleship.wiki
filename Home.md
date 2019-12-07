@@ -45,7 +45,7 @@
       * run for each ship in @ships:
         * loop: prompt for valid coodinates
           * capture user input
-          * slice up into an array of coordinate keys
+          * shovel into an array of coordinate keys
           * run valid_placement? on that array
           * if not: print feedback and restart loop
           * if valid: place ship and go to next ship in @ships
@@ -58,9 +58,4 @@
   array << coordinates
   #validation loop
   board.place(ship, array)
-```
-
-
-```
-~
 ```
