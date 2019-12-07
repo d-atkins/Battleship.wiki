@@ -12,14 +12,15 @@
   * attritubes: board (Board object), remaining_guess (Array)
   * methods: initialize, set_up
 
-## play_game.rb
+## game.rb
 
-```
 * attritubes: 
-player (Player object), computer (Computer object)
-* methods: initialize, set_up
-```
+  > a game object should have a player and a computer. the player and user each have their own boards.
 
+* methods: initialize
+  > #initialize:
+    > initialize should instantiate the player and computer
+  > #set_up
 ## player.rb
 
 ```
