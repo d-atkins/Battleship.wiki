@@ -69,7 +69,7 @@
 
 ### methods:
   * Computer methods should handle randomly choosing where to place ships, randomly picking a coordinate to fire at the enemy, and having a coordinate (picked by the player) fired at on their own board
-  * #initialize - should instantiate the board, fill @coordinate_guess with keys -> `@coordinate_guess = @board.cells.keys`, set @ships to [sub and cruiser]
+  * #initialize - should instantiate the board, fill @coordinate_guesses with keys -> `@coordinate_guesses = @board.cells.keys`, set @ships to [sub and cruiser]
   * #get_ready:
       * run for each ship in @ships:
         * loop: 
