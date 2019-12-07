@@ -75,8 +75,7 @@
         * loop: 
           * take a sample from @coordinate_guesses for a starting point
           * generate an array
-            * to do: come up with logic
-            * generate consecutive coordinates that go right
+            * generate consecutive coordinates
               * pick a random row/column/point, chunk all of the ship-sized blocks, try a random one
               * helper methods: horizontal and vertical
           * run valid_placement? on that array
