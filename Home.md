@@ -18,7 +18,7 @@
   * a game object should have a HumanPlayer object and a ComputerPlayer object. the player and computer each have their own boards.
 
 ### methods:
-  * Game methods should handle the phases of a battleship game (setup, taking turns, and outcome of game)
+  * Game methods should handle the phases of a battleship game (setup, taking turns, check if game is over, and outcome of game)
   * #initialize:
     * initialize - should instantiate the player and computer
   * #set_up:
@@ -34,13 +34,31 @@
 ## class Human_Player
 
 ### attritubes: 
-  * a player object should have a Board object containing his/her own ships
+  * Board object - containing his/her own ships
+  * array of their ships
 
 ### methods:
   * Player methods should handle choosing where to place ships, picking a coordinate to fire at the enemy, and having a coordinate (picked by the computer) fired at on their own board
   * #initialize - should instantiate the board
   * #get_ready:
-    * 
+    * print prompt with instructions
+      * run for each ship in @ships:
+        * loop: prompt for valid coodinates
+          * capture user input
+          * slice up into an array of coordinate keys
+          * run valid_placement? on that array
+          * if not: print feedback and restart loop
+          * if valid: place ship and go to next ship in @ships
+
+```ruby
+  @ships.each do |ship|
+  coordinates = gets.chomp
+  
+  array = []
+  array << coordinates
+  #validation loop
+  board.place(ship, array)
+```
 
 
 ```
