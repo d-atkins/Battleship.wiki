@@ -7,21 +7,28 @@
   * methods: initialize, set_up
 * player class
   * attritubes: board (Board object)
-  * methods: initialize, set_up
+  * methods: initialize, get_ready
 * computer class
   * attritubes: board (Board object), remaining_guess (Array)
-  * methods: initialize, set_up
+  * methods: initialize, get_ready
 
-## game.rb
+## class Game
 
-* attritubes: 
-  > a game object should have a player and a computer. the player and user each have their own boards.
+### attritubes: 
+  * a game object should have a Player object and a Computer object. the player and computer each have their own boards.
 
-* methods:
-  > #initialize:
-    > initialize should instantiate the player and computer
-  > #set_up
-## player.rb
+### methods:
+  * Game methods should handle the phases of a battleship game (setup, taking turns, and outcome of game)
+  * #initialize:
+    * initialize should instantiate the player and computer
+  * #set_up:
+    * set_up should just call the respective get_ready methods of the player and computer
+      * this should result in the player's and computer's boards having ships on them
+
+## class Player
+
+### attritubes: 
+  * a player object should have a Board object containing his/her own ships
 
 ```
 ~
