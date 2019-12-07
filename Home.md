@@ -59,3 +59,29 @@
   #validation loop
   board.place(ship, array)
 ```
+
+## class Computer_Player
+
+### attritubes: 
+  * @board - Board object - containing his/her own ships
+  * @ships - array of their Ship objects
+  * @coordinate_guesses - array of all keys in the board -> computer will remove key after guessing so it doesn't repeat that same guess later
+
+### methods:
+  * Computer methods should handle randomly choosing where to place ships, randomly picking a coordinate to fire at the enemy, and having a coordinate (picked by the player) fired at on their own board
+  * #initialize - should instantiate the board, fill @coordinate_guess with keys -> `@coordinate_guess = @board.cells.keys`, set @ships to [sub and cruiser]
+  * #get_ready:
+      * run for each ship in @ships:
+        * loop: 
+          * take a sample from @coordinate_guesses for a starting point
+          * generate an array
+            * to do: come up with logic
+            * generate consecutive coordinates that go right
+              * pick a random row/column/point, chunk all of the ship-sized blocks, try a random one
+              * helper methods: horizontal and vertical
+          * run valid_placement? on that array
+          * if not valid: restart loop
+          * if valid: place ship and go to next ship in @ships
+      * print that it has placed ships
+
+@board.cells[@coordinate_guesses.sample]
