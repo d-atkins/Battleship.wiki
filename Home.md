@@ -20,7 +20,7 @@
 ### methods:
   * Game methods should handle the phases of a battleship game (setup, taking turns, and outcome of game)
   * #initialize:
-    * initialize should instantiate the player and computer
+    * initialize - should instantiate the player and computer
   * #set_up:
     * set_up should just call the respective get_ready methods of the player and computer
       * this should result in the player's and computer's boards having ships on them. All of the work to place ships will be done in the Player and Computer classes, #set_up will simply invoke those methods
@@ -35,6 +35,11 @@
 
 ### attritubes: 
   * a player object should have a Board object containing his/her own ships
+
+### methods:
+  * Player methods should handle choosing where to place ships, picking a coordinate to fire at the enemy, and having a coordinate (picked by the computer) fired at on their own board
+  * #initialize - should instantiate the board
+
 
 ```
 ~
