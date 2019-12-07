@@ -6,7 +6,7 @@
   * attritubes: player (Player object), computer (Computer object)
   * methods: initialize, set_up
 * human_player class
-  * attritubes: board (Board object)
+  * attritubes: board (Board object), ships (Array)
   * methods: initialize, get_ready
 * computer_player class
   * attritubes: board (Board object), remaining_guess (Array)
@@ -34,8 +34,8 @@
 ## class Human_Player
 
 ### attritubes: 
-  * Board object - containing his/her own ships
-  * array of their ships
+  * @board - Board object - containing his/her own ships
+  * @ships - array of their Ship objects
 
 ### methods:
   * Player methods should handle choosing where to place ships, picking a coordinate to fire at the enemy, and having a coordinate (picked by the computer) fired at on their own board
