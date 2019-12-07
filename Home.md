@@ -1,21 +1,21 @@
 # Welcome to the Battleship wiki!
 
-## Current steps (iteration 3:
+## Current steps (iteration 3):
 
-* play_game class
+* game class
   * attritubes: player (Player object), computer (Computer object)
   * methods: initialize, set_up
-* player class
+* human_player class
   * attritubes: board (Board object)
   * methods: initialize, get_ready
-* computer class
+* computer_player class
   * attritubes: board (Board object), remaining_guess (Array)
   * methods: initialize, get_ready
 
 ## class Game
 
 ### attritubes: 
-  * a game object should have a Player object and a Computer object. the player and computer each have their own boards.
+  * a game object should have a HumanPlayer object and a ComputerPlayer object. the player and computer each have their own boards.
 
 ### methods:
   * Game methods should handle the phases of a battleship game (setup, taking turns, and outcome of game)
@@ -31,7 +31,7 @@
         end
         ```
 
-## class Player
+## class Human_Player
 
 ### attritubes: 
   * a player object should have a Board object containing his/her own ships
@@ -39,6 +39,8 @@
 ### methods:
   * Player methods should handle choosing where to place ships, picking a coordinate to fire at the enemy, and having a coordinate (picked by the computer) fired at on their own board
   * #initialize - should instantiate the board
+  * #get_ready:
+    * 
 
 
 ```
