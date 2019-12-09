@@ -18,6 +18,12 @@
   * Game methods should handle the phases of a battleship game (setup, taking turns, check if game is over, and outcome of game)
   * #run_game - call setup once on CPU and human player, loop: take_turn(human) -> game_over? -> take_turn(CPU) -> game_over?
     * once loop is broken, report winner
+    * ```ruby
+      until game is over
+        take_turn(player)
+        break if game is over
+        take_turn(CPU)
+      ```
   * #setup - call get_ready on human_player and computer_player
   * #take_turn - take (player) parameter, call send_fire on player (can be CPU or human)
   * #game_over? - tell you if all ships have been sunk for either CPU or player, report winner
