@@ -12,7 +12,7 @@
   * attritubes: player (Player object), computer (Computer object)
   * methods: initialize, set_up, **take_turn,** **game_over?,** **run_game,**
 
-## class Game
+## Game class
 
 ### methods:
   * Game methods should handle the phases of a battleship game (setup, taking turns, check if game is over, and outcome of game)
