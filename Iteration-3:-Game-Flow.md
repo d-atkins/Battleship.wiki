@@ -1,4 +1,4 @@
-- [ ] 1. #send_fire and #receive_fire in human_player and computer_player
+- [x] 1. #send_fire and #receive_fire in human_player and computer_player
 - [ ] 2. make game class
 - [ ] 3. #setup in game
 - [ ] 4. #game_over?
