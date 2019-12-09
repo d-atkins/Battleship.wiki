@@ -24,5 +24,5 @@
 
 
 ### computer and human classes
-  * #send_fire - return a coordinate to send fire to opponent's board
+  * #send_fire - return a validated coordinate (to fire at opponent's board)
   * #receive_fire - call fire_upon on the cell referenced by the given coordinate
