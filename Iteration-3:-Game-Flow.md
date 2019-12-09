@@ -20,14 +20,29 @@
     * once loop is broken, report winner
     * ```ruby
       until game is over
-        take_turn(player)
+        take_turn(player, CPU)
         break if game is over
-        take_turn(CPU)
+        take_turn(CPU, player)
       ```
   * #setup - call get_ready on human_player and computer_player
-  * #take_turn - take (player) parameter, call send_fire on player (can be CPU or human)
+  * #take_turn(attacker, defender) - take (player) parameter, call send_fire on player (can be CPU or human)
+    ```ruby
+    coordinate = player.send_fire
+    defender.receive_fire(coordinate)
+    ```
+    
   * #game_over? - tell you if all ships have been sunk for either CPU or player, report winner
-
+    ```ruby
+    if player.ships.all?{ |ship| ship.sunk?} 
+      puts "I won!"
+      return true
+    end
+    if computer.ships.all? { |ship| ship.sunk? }
+      puts "You won!"
+      return true
+    end
+    false
+    ```
 
 ### computer and human classes
   * #send_fire - return a validated coordinate (to fire at opponent's board)
