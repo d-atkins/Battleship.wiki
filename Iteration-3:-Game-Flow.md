@@ -19,7 +19,7 @@
   * #run_game - call setup once on CPU and human player, loop: take_turn(human) -> game_over? -> take_turn(CPU) -> game_over?
     * once loop is broken, report winner
   * #setup - call get_ready on human_player and computer_player
-  * #take_turn - have human pick coordinate to fire on > CPU fires on a coordinate of the human's
+  * #take_turn - take (player) parameter, call send_fire on player (can be CPU or human)
   * #game_over? - tell you if all ships have been sunk for either CPU or player, report winner
 
 
