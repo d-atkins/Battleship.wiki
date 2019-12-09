@@ -5,3 +5,5 @@
   * style points: refactor into helper methods
 ## Game
 * make who goes first random
+## Tests
+* refactor all tests with a setup
