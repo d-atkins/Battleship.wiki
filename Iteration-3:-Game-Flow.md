@@ -4,7 +4,7 @@
 4. #game_over?
 5. #take_turn
 6. #run_game
-- [ ] hi
+- [x] hi
 - [ ] hi
 
 ## Game Phase (iteration 3):
