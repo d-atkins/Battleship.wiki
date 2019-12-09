@@ -1,6 +1,6 @@
 # Welcome to the Battleship wiki!
 
-## Current steps (iteration 3):
+## Setup Phase (iteration 3):
 
 * game class
   * attritubes: player (Player object), computer (Computer object)
