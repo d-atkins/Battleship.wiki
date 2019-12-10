@@ -11,3 +11,9 @@
 * refactor all tests with a setup
 ## Color
 * color
+## Iteration 4
+* implement dynamic board size
+  * presets: small, default, large
+  * user defined
+* custom ships
+* smart(er) AI
