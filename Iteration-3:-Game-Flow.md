@@ -24,14 +24,14 @@
         break if game is over
         take_turn(CPU, player)
       ```
-  * #setup - call get_ready on human_player and computer_player
-  * #take_turn(attacker, defender) - take (player) parameter, call send_fire on player (can be CPU or human)
+  * **#setup** - call get_ready on human_player and computer_player
+  * **#take_turn**I (attacker, defender) - take (player) parameter, call send_fire on player (can be CPU or human)
     ```ruby
     coordinate = player.send_fire
     defender.receive_fire(coordinate)
     ```
     
-  * #game_over? - tell you if all ships have been sunk for either CPU or player, report winner
+  * **#game_over?** - tell you if all ships have been sunk for either CPU or player, report winner
     ```ruby
     if player.ships.all?{ |ship| ship.sunk?} 
       puts "I won!"
