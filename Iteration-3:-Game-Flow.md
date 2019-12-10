@@ -2,8 +2,9 @@
 - [x] 2. make game class
 - [x] 3. #setup in game
 - [ ] 4. #take_turn
-- [ ] 5. #game_over?
-- [ ] 6. #run_game
+- [ ] 5. #print_boards - call computer.print_board and human.print_board
+- [ ] 6. #game_over?
+- [ ] 7. #run_game
 
 
 ## Game Phase (iteration 3):
