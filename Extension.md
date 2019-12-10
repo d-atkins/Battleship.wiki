@@ -6,5 +6,8 @@
 ## Game
 * make who goes first random
 * reveal computer's ships at the end
+* make game handle all printing to terminal
 ## Tests
 * refactor all tests with a setup
+## Color
+* color
