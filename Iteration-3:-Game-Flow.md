@@ -1,8 +1,8 @@
 - [x] 1. #send_fire and #receive_fire in human_player and computer_player
 - [x] 2. make game class
-- [ ] 3. #setup in game
-- [ ] 4. #game_over?
-- [ ] 5. #take_turn
+- [x] 3. #setup in game
+- [ ] 4. #take_turn
+- [ ] 5. #game_over?
 - [ ] 6. #run_game
 
 
