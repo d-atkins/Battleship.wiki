@@ -48,7 +48,7 @@ Workload Expectations (What features do we each want to work on?):
 
 - Challenge ourselves with the things we think we need to work on
 - Both of us work through everything
-- Do with it takes (within reason)
+- Do what it takes (within reason)
 
 Workflow Expectations (Git workflow/Tools/Code Review/Reviewing Pull Requests/Debugging and Problem-solving Techniques):
 
