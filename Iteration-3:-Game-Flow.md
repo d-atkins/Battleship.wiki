@@ -25,7 +25,7 @@
         take_turn(CPU, player)
       ```
   * **#setup** - call get_ready on human_player and computer_player
-  * **#take_turn**I (attacker, defender) - take (player) parameter, call send_fire on player (can be CPU or human)
+  * **#take_turn** (attacker, defender) - take (player) parameter, call send_fire on player (can be CPU or human)
     ```ruby
     coordinate = player.send_fire
     defender.receive_fire(coordinate)
